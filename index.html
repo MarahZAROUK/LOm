@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوم | متجر الملابس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="brand">لوم<span>.</span></div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#cats">الأقسام</a></li>
+        <li><a href="#products">المنتجات</a></li>
+        <li><a href="#">عروض</a></li>
+        <li><a href="#">تواصل معنا</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn desktop-only" aria-label="بحث">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="عربة التسوق">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count">3</span>
+      </button>
+      <button class="burger" id="burgerBtn" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#">الرئيسية</a></li>
+      <li><a href="#cats">الأقسام</a></li>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#">عروض</a></li>
+      <li><a href="#">تواصل معنا</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="stitch"></div>
+
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">تشكيلة الموسم الجديدة</span>
+      <h1>خطوط بسيطة، أناقة تدوم</h1>
+      <p>ملابس مصممة بعناية من أقمشة مختارة، لإطلالة يومية مريحة وأنيقة في آن واحد.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="#products" class="btn">تسوّق الآن</a>
+        <a href="#cats" class="btn btn-outline">استعرض الأقسام</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?w=700&q=80" alt="إطلالة من التشكيلة الجديدة">
+      <div class="tag">
+        <span>تشكيلة الخريف</span>
+        <span>ابتداءً من 149 ر.س</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stitch"></div>
+
+
+<section id="cats">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>تسوّق حسب القسم</h2>
+      <p>كل قسم مختار بعناية ليناسب ذوقك</p>
+    </div>
+    <div class="cats">
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80" alt="ملابس رجالية">
+        <div class="cat-label">رجالي</div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&q=80" alt="ملابس نسائية">
+        <div class="cat-label">نسائي</div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=500&q=80" alt="ملابس أطفال">
+        <div class="cat-label">أطفال</div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=500&q=80" alt="إكسسوارات">
+        <div class="cat-label">إكسسوارات</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="products" style="background:var(--blue-light);">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>الأكثر مبيعاً</h2>
+      <p>قطع اخترناها لك هذا الأسبوع</p>
+    </div>
+    <div class="products">
+
+      <div class="product-card">
+        <div class="product-img">
+          <span class="badge">جديد</span>
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80" alt="قميص أزرق كلاسيكي">
+        </div>
+        <div class="product-body">
+          <h3>قميص أزرق كلاسيكي</h3>
+          <div class="product-meta">
+            <div><span class="price">179 ر.س</span></div>
+            <button class="add-btn">أضف للعربة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <span class="badge">خصم</span>
+          <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=400&q=80" alt="جاكيت خفيف">
+        </div>
+        <div class="product-body">
+          <h3>جاكيت خفيف بتصميم عصري</h3>
+          <div class="product-meta">
+            <div><span class="price">249 ر.س</span><span class="old-price">320 ر.س</span></div>
+            <button class="add-btn">أضف للعربة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400&q=80" alt="فستان صيفي">
+        </div>
+        <div class="product-body">
+          <h3>فستان صيفي فضفاض</h3>
+          <div class="product-meta">
+            <div><span class="price">199 ر.س</span></div>
+            <button class="add-btn">أضف للعربة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80" alt="بنطال جينز">
+        </div>
+        <div class="product-body">
+          <h3>بنطال جينز أزرق</h3>
+          <div class="product-meta">
+            <div><span class="price">159 ر.س</span></div>
+            <button class="add-btn">أضف للعربة</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="stitch"></div>
+<section class="promo">
+  <div class="promo-inner">
+    <div class="promo-item"><strong>شحن مجاني</strong><span>للطلبات فوق 200 ر.س</span></div>
+    <div class="promo-item"><strong>إرجاع خلال 14 يوم</strong><span>بدون أي تعقيد</span></div>
+    <div class="promo-item"><strong>دفع آمن</strong><span>جميع وسائل الدفع متاحة</span></div>
+  </div>
+</section>
+
+
+<section class="newsletter">
+  <div class="section-inner">
+    <h2>كن أول من يعلم</h2>
+    <p>اشترك ليصلك كل جديد عن التشكيلات والعروض</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('تم الاشتراك بنجاح!');">
+      <input type="email" placeholder="بريدك الإلكتروني" required>
+      <button type="submit">اشتراك</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:14px;">لوم<span>.</span></div>
+      <p style="color:var(--muted);font-size:14px;max-width:280px;">متجر ملابس يجمع بين البساطة والجودة، بتصاميم تناسب حياتك اليومية.</p>
+    </div>
+    <div>
+      <h4>تسوق</h4>
+      <ul>
+        <li><a href="#">رجالي</a></li>
+        <li><a href="#">نسائي</a></li>
+        <li><a href="#">أطفال</a></li>
+        <li><a href="#">إكسسوارات</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>الشركة</h4>
+      <ul>
+        <li><a href="#">من نحن</a></li>
+        <li><a href="#">تواصل معنا</a></li>
+        <li><a href="#">الوظائف</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>الدعم</h4>
+      <ul>
+        <li><a href="#">الشحن والإرجاع</a></li>
+        <li><a href="#">الأسئلة الشائعة</a></li>
+        <li><a href="#">سياسة الخصوصية</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 متجر لوم. جميع الحقوق محفوظة.</span>
+    <span>صنع بحب لعشاق الأناقة البسيطة</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
